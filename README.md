@@ -83,7 +83,7 @@ This is the most involved step. You will need to adapt the Signal Server source 
 
 1.  **Install a Web Server/Proxy:** It's best practice to run a web server like Nginx in front of your Java application to handle incoming HTTPS traffic.
 2.  **Obtain TLS Certificates:** Use a tool like `certbot` to get free TLS certificates from Let's Encrypt for all your subdomains.
-3.  **Configure Nginx:** Configure Nginx as a reverse proxy to pass traffic to your running Signal Server application.
+3.  **Configure Nginx:** Configure Nginx as a a reverse proxy to pass traffic to your running Signal Server application.
 
 ## 4. Final Steps and Maintenance
 
